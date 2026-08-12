@@ -1,4 +1,4 @@
 [submodule "smart-solar-charge"]
 	path = smart-solar-charge
-	url = https://github.com/YOUR_GITHUB_USERNAME/smart-solar-charge.git
+	url = https://github.com/Fusion-Z/Smart-Solar-Charge.git
 	branch = main
